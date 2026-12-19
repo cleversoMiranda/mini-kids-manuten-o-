@@ -1,20 +1,22 @@
 MINI KIDS GESTÃO — BETA WEB / PWA v0.1
 
-CONTEÚDO
-- index.html: aplicativo web
-- manifest.webmanifest: configuração de instalação
-- sw.js: cache para abrir a interface offline depois da primeira visita online
-- icons/: ícones do aplicativo
+ARQUIVOS
+- index.html: interface e funcionalidades do aplicativo
+- manifest.webmanifest: configuração de instalação como aplicativo
+- sw.js: cache da interface para reabertura offline
+- icon-192.png e icon-512.png: ícones usados pelo PWA
 
 PUBLICAÇÃO
-1. Extraia o ZIP.
-2. Publique o conteúdo da pasta minikids_app em uma hospedagem estática com HTTPS (por exemplo, Netlify Drop).
-3. Abra o endereço HTTPS gerado no Google Chrome do Android.
-4. No menu do Chrome, escolha “Instalar app” ou “Adicionar à tela inicial”.
+1. Publique os arquivos desta pasta em uma hospedagem estática com HTTPS.
+2. Abra o endereço HTTPS no Google Chrome do Android.
+3. No menu do Chrome, escolha “Instalar app” ou “Adicionar à tela inicial”.
+4. Abra o aplicativo instalado e faça um cadastro de teste.
+5. Em “Mais opções”, exporte um backup JSON para conferir a cópia dos dados.
 
 DADOS E LIMITAÇÕES
-- Os cadastros ficam no armazenamento local do navegador/aparelho.
-- Não há sincronização em nuvem, login ou compartilhamento entre aparelhos.
-- Faça exportações de backup em “Mais opções”. Limpar os dados do navegador pode apagar os cadastros locais.
-- O cache offline permite reabrir a interface depois da primeira visita online; não é sincronização nem garantia de backup.
-- A versão beta não deve ser usada como único registro oficial da operação.
+- Esta beta é individual: os dados ficam no armazenamento local do navegador/aparelho.
+- Não há login, compartilhamento entre funcionários ou sincronização em nuvem nesta etapa.
+- Os dados permanecem ao fechar e reabrir o aplicativo no mesmo aparelho/navegador.
+- O cache offline permite reabrir a interface após a primeira visita online; não é sincronização nem backup.
+- Exporte backups regularmente. Limpar os dados do navegador pode apagar os cadastros locais.
+- A beta ainda não deve ser usada como único registro oficial da operação.
