@@ -1,5 +1,11 @@
 MINI KIDS GESTÃO — BETA WEB / PWA v0.1
 
+MÓDULOS
+- Painel geral, carrinhos, estoque, shoppings, serviços urgentes e sangrias.
+- Registro de objetos: foto pela câmera ou galeria, data, motivo e origem.
+- Exportação de backup JSON em “Mais opções”.
+- Compras, vendas, movimentações e relatórios foram retirados desta versão.
+
 ARQUIVOS
 - index.html: interface e funcionalidades do aplicativo
 - manifest.webmanifest: configuração de instalação como aplicativo
@@ -14,9 +20,9 @@ PUBLICAÇÃO
 5. Em “Mais opções”, exporte um backup JSON para conferir a cópia dos dados.
 
 DADOS E LIMITAÇÕES
-- Esta beta é individual: os dados ficam no armazenamento local do navegador/aparelho.
+- Esta beta é individual: os dados e fotos ficam no armazenamento local do navegador/aparelho.
+- As fotos são comprimidas para reduzir o espaço utilizado.
 - Não há login, compartilhamento entre funcionários ou sincronização em nuvem nesta etapa.
-- Os dados permanecem ao fechar e reabrir o aplicativo no mesmo aparelho/navegador.
 - O cache offline permite reabrir a interface após a primeira visita online; não é sincronização nem backup.
-- Exporte backups regularmente. Limpar os dados do navegador pode apagar os cadastros locais.
+- Exporte backups regularmente. Limpar os dados do navegador pode apagar os cadastros e fotos locais.
 - A beta ainda não deve ser usada como único registro oficial da operação.
