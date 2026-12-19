@@ -1,0 +1,20 @@
+MINI KIDS GESTÃO — BETA WEB / PWA v0.1
+
+CONTEÚDO
+- index.html: aplicativo web
+- manifest.webmanifest: configuração de instalação
+- sw.js: cache para abrir a interface offline depois da primeira visita online
+- icons/: ícones do aplicativo
+
+PUBLICAÇÃO
+1. Extraia o ZIP.
+2. Publique o conteúdo da pasta minikids_app em uma hospedagem estática com HTTPS (por exemplo, Netlify Drop).
+3. Abra o endereço HTTPS gerado no Google Chrome do Android.
+4. No menu do Chrome, escolha “Instalar app” ou “Adicionar à tela inicial”.
+
+DADOS E LIMITAÇÕES
+- Os cadastros ficam no armazenamento local do navegador/aparelho.
+- Não há sincronização em nuvem, login ou compartilhamento entre aparelhos.
+- Faça exportações de backup em “Mais opções”. Limpar os dados do navegador pode apagar os cadastros locais.
+- O cache offline permite reabrir a interface depois da primeira visita online; não é sincronização nem garantia de backup.
+- A versão beta não deve ser usada como único registro oficial da operação.
